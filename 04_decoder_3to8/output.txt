@@ -1,0 +1,9 @@
+# values of a=0 and b=0 and c=0 and output y=00000001
+# values of a=0 and b=0 and c=1 and output y=00000010
+# values of a=0 and b=1 and c=0 and output y=00000100
+# values of a=0 and b=1 and c=1 and output y=00001000
+# values of a=1 and b=0 and c=0 and output y=00010000
+# values of a=1 and b=0 and c=1 and output y=00100000
+# values of a=1 and b=1 and c=0 and output y=01000000
+# values of a=1 and b=1 and c=1 and output y=10000000
+# ** Note: $finish at 90 ns

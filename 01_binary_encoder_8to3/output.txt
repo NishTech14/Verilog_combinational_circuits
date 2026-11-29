@@ -1,0 +1,9 @@
+# input i=10000000 and output y=111
+# input i=01000000 and output y=110
+# input i=00100000 and output y=101
+# input i=00010000 and output y=100
+# input i=00001000 and output y=011
+# input i=00000100 and output y=010
+# input i=00000010 and output y=001
+# input i=00000001 and output y=000
+# ** Note: $finish at 100 ns

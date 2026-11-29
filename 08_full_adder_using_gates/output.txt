@@ -1,0 +1,9 @@
+# input a=0:b=0:cin=0 and output sum=0:carry=0
+# input a=0:b=0:cin=1 and output sum=1:carry=0
+# input a=0:b=1:cin=0 and output sum=1:carry=0
+# input a=0:b=1:cin=1 and output sum=0:carry=1
+# input a=1:b=0:cin=0 and output sum=1:carry=0
+# input a=1:b=0:cin=1 and output sum=0:carry=1
+# input a=1:b=1:cin=0 and output sum=0:carry=1
+# input a=1:b=1:cin=1 and output sum=1:carry=1
+# ** Note: $finish at 100 ns

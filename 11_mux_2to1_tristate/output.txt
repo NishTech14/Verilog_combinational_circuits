@@ -1,0 +1,5 @@
+# input a=1:b=0:s=1 and output y=1
+# input a=1:b=0:s=0 and output y=0
+# input a=1:b=0:s=1 and output y=1
+# input a=1:b=0:s=0 and output y=0
+# ** Note: $finish at 60 ns

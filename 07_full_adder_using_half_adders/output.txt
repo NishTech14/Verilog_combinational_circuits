@@ -1,0 +1,9 @@
+# values of a=0 b=0 cin=0 and sum=0 carry=0
+# values of a=0 b=0 cin=1 and sum=1 carry=0
+# values of a=0 b=1 cin=0 and sum=1 carry=0
+# values of a=0 b=1 cin=1 and sum=0 carry=1
+# values of a=1 b=0 cin=0 and sum=1 carry=0
+# values of a=1 b=0 cin=1 and sum=0 carry=1
+# values of a=1 b=1 cin=0 and sum=0 carry=1
+# values of a=1 b=1 cin=1 and sum=1 carry=1
+# ** Note: $finish at 90 ns

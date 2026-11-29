@@ -1,0 +1,2 @@
+# Simulation finished at 40 ns ($finish).
+# This testbench has no $monitor, so the result is read from the waveform below.

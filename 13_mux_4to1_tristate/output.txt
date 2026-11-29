@@ -1,0 +1,5 @@
+# inputs i[0]=1:i[1]=0:i[2]=0:i[3]=0:s[0]=0:s[1]=0 and output y1
+# inputs i[0]=0:i[1]=0:i[2]=0:i[3]=0:s[0]=1:s[1]=0 and output y0
+# inputs i[0]=0:i[1]=0:i[2]=1:i[3]=0:s[0]=0:s[1]=1 and output y1
+# inputs i[0]=0:i[1]=0:i[2]=0:i[3]=0:s[0]=1:s[1]=1 and output y0
+# ** Note: $finish at 100 ns

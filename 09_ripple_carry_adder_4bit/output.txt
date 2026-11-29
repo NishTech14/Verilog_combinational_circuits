@@ -1,0 +1,4 @@
+# input a=0101:b=1010:cin=0 and sum=1111:carry=0
+# input a=0001:b=0011:cin=0 and sum=0100:carry=0
+# input a=1000:b=1001:cin=0 and sum=0001:carry=1
+# ** Note: $finish at 100 ns

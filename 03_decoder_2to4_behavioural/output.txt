@@ -1,0 +1,5 @@
+# values of a=0 and b=0 and output i=0001
+# values of a=0 and b=1 and output i=0010
+# values of a=1 and b=0 and output i=0100
+# values of a=1 and b=1 and output i=1000
+# ** Note: $finish at 70 ns
